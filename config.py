@@ -29,10 +29,10 @@ def _float_env(name, default, *, minimum=0.0, maximum=None):
     return value
 
 # Telegram hosting bot token (required)
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8600987032:AAE1Q3Nvj89CaK1OwJ7k6AObrxdx2XlTJUA").strip()
 
 # FamGateway settings
-FAMGATEWAY_API_KEY = os.getenv("FAMGATEWAY_API_KEY", "").strip()
+FAMGATEWAY_API_KEY = os.getenv("FAMGATEWAY_API_KEY", "fam_539993c8b3c8c5ab22453086a2c7a6dcf6d4f565").strip()
 if FAMGATEWAY_API_KEY.startswith("PASTE_"):
     FAMGATEWAY_API_KEY = ""
 FAMGATEWAY_API_URL = os.getenv("FAMGATEWAY_API_URL", "https://famgateway.in/").strip()
